@@ -3,7 +3,7 @@ Feature: Adactin Hotel login
   I want to sign in
   So that I can search for available hotels
 
-  @login @credential-validation
+  @URLOpen @credential-validation
   Scenario Outline: Handle valid, invalid, or empty credentials
     Given I open the Adactin Hotel login page
     Then the login form should be visible
