@@ -1,0 +1,22 @@
+{
+  "name": "ai-integration",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:bdd": "cucumber-js --profile default",
+    "test:bdd:headed": "cucumber-js --profile chromium-headed",
+    "test:bdd:chromium": "cucumber-js --profile chromium",
+    "test:bdd:chromium:headed": "cucumber-js --profile chromium-headed"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.3.0",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}

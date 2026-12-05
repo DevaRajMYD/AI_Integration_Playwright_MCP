@@ -1,0 +1,161 @@
+- generic [active] [ref=f1e1]:
+  - table [ref=f1e2]:
+    - rowgroup [ref=f1e3]:
+      - row [ref=f1e4]:
+        - cell [ref=f1e5]:
+          - img "AdactIn Group" [ref=f1e6]
+        - cell [ref=f1e7]:
+          - 'img "Adactin Group: Hotel Reservation System" [ref=f1e8]'
+      - row [ref=f1e9]:
+        - cell [ref=f1e10]
+  - table [ref=f1e11]:
+    - rowgroup [ref=f1e12]:
+      - row [ref=f1e13]:
+        - cell "Welcome to Adactin Group of Hotels" [ref=f1e14]
+        - cell [ref=f1e15]:
+          - textbox [ref=f1e16]: Hello KarpagamBalu!
+          - link "Search Hotel" [ref=f1e17] [cursor=pointer]:
+            - /url: SearchHotel.php
+          - text: "|"
+          - link "Booked Itinerary" [ref=f1e18] [cursor=pointer]:
+            - /url: BookedItinerary.php
+          - text: "|"
+          - link "Change Password" [ref=f1e19] [cursor=pointer]:
+            - /url: ChangePassword.php
+          - text: "|"
+          - link "Logout" [ref=f1e20] [cursor=pointer]:
+            - /url: Logout.php
+        - cell [ref=f1e21]:
+          - table [ref=f1e22]:
+            - rowgroup [ref=f1e23]:
+              - row [ref=f1e24]:
+                - cell [ref=f1e25]:
+                  - heading "Adactin Hotel Mobile App" [level=4] [ref=f1e26]
+                  - link "DOWNLOAD" [ref=f1e27] [cursor=pointer]:
+                    - /url: https://adactinhotelapp.com/resources/AdactinHotelApp_SetupGuide.pdf
+                  - text: the Hotel Mobile App and extend your experience. Click to know more about how to get the app on Android or IOS.
+              - row [ref=f1e28]:
+                - cell [ref=f1e29]:
+                  - heading "HotelApp Web Services" [level=4] [ref=f1e30]
+                  - text: Access Hotel App SOAP and Rest Services to learn web services testing.
+                  - link "Click" [ref=f1e31] [cursor=pointer]:
+                    - /url: https://adactinhotelapp.com/HotelAdactinWebServices/
+                  - text: to know more.
+              - row [ref=f1e32]:
+                - cell [ref=f1e33]:
+                  - heading "Sample TestCases" [level=4] [ref=f1e34]
+                  - link "DOWNLOAD" [ref=f1e35] [cursor=pointer]:
+                    - /url: http://adactinhotelapp.com/resources/Sample-TestCases_HotelApplication.pdf
+                  - text: a complete set of readymade sample TEST CASES for this application. Enjoy automation!
+              - row [ref=f1e36]:
+                - cell [ref=f1e37]:
+                  - heading "Known Defects" [level=4] [ref=f1e38]
+                  - link "DOWNLOAD" [ref=f1e39] [cursor=pointer]:
+                    - /url: http://adactinhotelapp.com/resources/KnownDefects_HotelApp.pdf
+                  - text: list of known defects for this application.
+              - row [ref=f1e40]:
+                - cell [ref=f1e41]:
+                  - heading "Book on Automation" [level=4] [ref=f1e42]
+                  - iframe [ref=f1e43]
+              - row [ref=f1e44]:
+                - cell [ref=f1e45]:
+                  - heading "About Adactin" [level=4] [ref=f1e46]
+                  - text: Get solutions for all your testing needs. Visit
+                  - link "www.adactin.com" [ref=f1e47] [cursor=pointer]:
+                    - /url: http://www.adactin.com
+                  - text: today!
+      - row [ref=f1e48]:
+        - cell [ref=f1e49]:
+          - table [ref=f1e51]:
+            - rowgroup [ref=f1e52]:
+              - row [ref=f1e53]:
+                - cell "Search Hotel (Fields marked with Red asterix (*) are mandatory)" [ref=f1e54]
+              - row [ref=f1e55]:
+                - cell "Location*" [ref=f1e56]
+                - cell "- Select Location -" [ref=f1e57]:
+                  - combobox [ref=f1e58]:
+                    - option "- Select Location -" [selected]
+                    - option "Sydney"
+                    - option "Melbourne"
+                    - option "Brisbane"
+                    - option "Adelaide"
+                    - option "London"
+                    - option "New York"
+                    - option "Los Angeles"
+                    - option "Paris"
+              - row [ref=f1e59]:
+                - cell "Hotels" [ref=f1e60]
+                - cell "- Select Hotel -" [ref=f1e61]:
+                  - combobox [ref=f1e62]:
+                    - option "- Select Hotel -" [selected]
+                    - option "Hotel Creek"
+                    - option "Hotel Sunshine"
+                    - option "Hotel Hervey"
+                    - option "Hotel Cornice"
+              - row [ref=f1e63]:
+                - cell "Room Type" [ref=f1e64]
+                - cell "- Select Room Type -" [ref=f1e65]:
+                  - combobox [ref=f1e66]:
+                    - option "- Select Room Type -" [selected]
+                    - option "Standard"
+                    - option "Double"
+                    - option "Deluxe"
+                    - option "Super Deluxe"
+              - row [ref=f1e67]:
+                - cell "Number of Rooms*" [ref=f1e68]
+                - cell "1 - One" [ref=f1e69]:
+                  - combobox [ref=f1e70]:
+                    - option "- Select Number of Rooms -"
+                    - option "1 - One" [selected]
+                    - option "2 - Two"
+                    - option "3 - Three"
+                    - option "4 - Four"
+                    - option "5 - Five"
+                    - option "6 - Six"
+                    - option "7 - Seven"
+                    - option "8 - Eight"
+                    - option "9 - Nine"
+                    - option "10 - Ten"
+              - row [ref=f1e71]:
+                - cell "Check In Date*" [ref=f1e72]
+                - cell [ref=f1e73]:
+                  - textbox [ref=f1e74]: 02/12/2026
+                  - text: (dd/mm/yyyy)
+              - row [ref=f1e75]:
+                - cell "Check Out Date*" [ref=f1e76]
+                - cell [ref=f1e77]:
+                  - textbox [ref=f1e78]: 03/12/2026
+                  - text: (dd/mm/yyyy)
+              - row [ref=f1e79]:
+                - cell "Adults per Room*" [ref=f1e80]
+                - cell "1 - One" [ref=f1e81]:
+                  - combobox [ref=f1e82]:
+                    - option "- Select Adults per Room -"
+                    - option "1 - One" [selected]
+                    - option "2 - Two"
+                    - option "3 - Three"
+                    - option "4 - Four"
+              - row [ref=f1e83]:
+                - cell "Children per Room" [ref=f1e84]
+                - cell "0 - None" [ref=f1e85]:
+                  - combobox [ref=f1e86]:
+                    - option "0 - None" [selected]
+                    - option "1 - One"
+                    - option "2 - Two"
+                    - option "3 - Three"
+                    - option "4 - Four"
+              - row [ref=f1e87]:
+                - cell [ref=f1e88]
+                - cell [ref=f1e89]:
+                  - button "Search" [ref=f1e90]
+                  - button "Reset" [ref=f1e91]
+  - table [ref=f1e92]:
+    - rowgroup [ref=f1e93]:
+      - row [ref=f1e94]:
+        - cell [ref=f1e95]
+      - row [ref=f1e96]:
+        - cell [ref=f1e97]:
+          - text: © 2026 -
+          - link "Adactin.com" [ref=f1e98] [cursor=pointer]:
+            - /url: http://www.adactin.com
+          - text: . All Rights Reserved. Adactin Group Pty. Ltd.
